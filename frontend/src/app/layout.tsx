@@ -33,7 +33,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   title: "أسعار — قارن سعر جوالك عبر كل المتاجر",
   description:
-    "منصة حيّة لمقارنة أسعار الجوالات عبر المتاجر، والحجز المسبق بالدفع عند الحضور.",
+    "نموذج تجريبي لمقارنة أسعار الجوالات بين المتاجر واستكشاف خطوات الحجز، باستخدام بيانات تجريبية.",
 };
 
 export default function RootLayout({
