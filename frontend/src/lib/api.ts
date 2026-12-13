@@ -32,7 +32,7 @@ export async function getProducts(params: { sort?: ProductSort } = {}) {
   return ok(list);
 }
 
-export async function getProduct(id: string): Promise<Product> {
+export async function getProduct(id: string): Promise<Product | undefined> {
   return ok(findProduct(id));
 }
 

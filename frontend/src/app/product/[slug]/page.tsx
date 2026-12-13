@@ -1,5 +1,6 @@
 import { Fragment } from 'react';
 import Link from 'next/link';
+import { notFound } from 'next/navigation';
 import { getProduct, getProductStores } from '@/lib/api';
 import RatingBar from '@/components/RatingBar';
 import Badge from '@/components/Badge';
@@ -29,6 +30,7 @@ function Block({ title, children }: { title: string; children: React.ReactNode }
 export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const product = await getProduct(slug);
+  if (!product) notFound();
   const stores = await getProductStores(slug);
   const bestStore = stores[0] || {
     name: 'متجر التقنية',

@@ -407,6 +407,6 @@ export const numeric = (price: string | number) => parseFloat(String(price).repl
 export const byDrop = (a: Product, b: Product) => parseFloat(b.drop || '0') - parseFloat(a.drop || '0');
 export const byPrice = (a: Product, b: Product) => numeric(a.from) - numeric(b.from);
 
-export function findProduct(id: string): Product {
-  return PRODUCTS.find((p) => p.id === id) || PRODUCTS[0];
+export function findProduct(id: string): Product | undefined {
+  return PRODUCTS.find((p) => p.id === id);
 }
